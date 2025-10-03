@@ -1,0 +1,11 @@
+﻿  Class.cpp
+  Triangle Class.cpp
+  Generating Code...
+Triangle Class.obj : error LNK2005: "public: __cdecl Class::Class(double,double,double,double,double)" (??0Class@@QEAA@NNNNN@Z) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: __cdecl Class::Class(void)" (??0Class@@QEAA@XZ) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: void __cdecl Class::findarea(void)" (?findarea@Class@@QEAAXXZ) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: void __cdecl Class::findperimeter(void)" (?findperimeter@Class@@QEAAXXZ) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: double __cdecl Class::returnarea(void)" (?returnarea@Class@@QEAANXZ) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: double __cdecl Class::returnperimeter(void)" (?returnperimeter@Class@@QEAANXZ) already defined in Class.obj
+Triangle Class.obj : error LNK2005: "public: void __cdecl Class::setTriangle(double,double,double,double,double)" (?setTriangle@Class@@QEAAXNNNNN@Z) already defined in Class.obj
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Triangle Class\x64\Debug\Triangle Class.exe : fatal error LNK1169: one or more multiply defined symbols found
